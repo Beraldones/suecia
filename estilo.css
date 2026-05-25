@@ -1,0 +1,154 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background: #f5f5f5;
+  color: #222;
+}
+
+header{
+  background: #005293;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav{
+  background: #FECB00;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a{
+  text-decoration: none;
+  color: #005293;
+  font-weight: bold;
+  margin: 0 15px;
+  transition: 0.3s;
+}
+
+nav a:hover{
+  color: white;
+}
+
+.banner{
+  height: 400px;
+  background-image: url('https://images.unsplash.com/photo-1509356843151-3e7d96241e11?q=80&w=1600&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner h1{
+  background: rgba(0,0,0,0.6);
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 50px;
+}
+
+.container{
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 0;
+}
+
+section{
+  background: white;
+  padding: 30px;
+  margin-bottom: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+h2{
+  color: #005293;
+  margin-bottom: 20px;
+}
+
+p{
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+ul{
+  margin-left: 20px;
+  line-height: 2;
+}
+
+.imagem{
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.cards{
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card{
+  flex: 1 1 250px;
+  background: #eaf4ff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card img{
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h3{
+  color: #005293;
+  padding: 15px;
+}
+
+.card p{
+  padding: 0 15px 15px;
+}
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table, th, td{
+  border: 1px solid #ccc;
+}
+
+th{
+  background: #005293;
+  color: white;
+  padding: 12px;
+}
+
+td{
+  padding: 12px;
+  text-align: center;
+}
+
+footer{
+  background: #005293;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+.imagem{
+  width: 100%;
+  height: 650px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-top: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
